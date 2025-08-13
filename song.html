@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<body>
+<button id="playBtn">Play Music</button>
+<button id="stopBtn">Stop Music</button>
+<p id="demo"></p>
+
+<script>
+    var audio;
+    document.getElementById("playBtn").addEventListener("click", playSong);
+    document.getElementById("stopBtn").addEventListener("click", stopSong);
+    
+    function playSong() {
+        if (!audio) {
+            audio = new Audio('aseventlistener.mp3');
+        }
+        document.getElementById("demo").innerHTML = "diljit's song is playing";
+        audio.play();
+    }
+
+    function stopSong() {
+        if (audio) {
+            audio.currentTime = 0;
+            document.getElementById("demo").innerHTML = "Music stopped";
+            audio.pause();
+        }
+    }
+    </script>
+
+</body>
+</html>

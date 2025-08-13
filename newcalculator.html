@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+   <style>
+     .maindiv{
+        height: 200px;
+        width: 150px;
+        margin: auto;
+        margin-top: 50px;
+        border: 1px solid black;
+    }
+    button{
+        font-size: 11px;
+        width: 33px;
+        height: 29px;
+        margin-top: 3px;
+        margin-left: 1px;
+    }
+    input{
+        width: 142px;
+        background-color: aquamarine;
+        height: 30px;
+        
+        
+    }
+   </style>
+</head>
+<body>
+    <div class="maindiv">
+        <input type="text" value="" id="inp1" disabled>
+        <br>
+        <button onclick="clean()">AC</button>
+        <button onclick="text(this)">%</button>
+        <button onclick="back()">back</button>
+        <button onclick="text(this)">/</button>
+        <br>
+        <button onclick="text(this)">7</button>
+        <button onclick="text(this)">8</button>
+        <button onclick="text(this)">9</button>
+        <button onclick="text(this)">*</button>
+        <br>
+        <button onclick="text(this)">4</button>
+        <button onclick="text(this)">5</button>
+        <button onclick="text(this)">6</button>
+        <button onclick="text(this)">-</button>
+        <br>
+        <button onclick="text(this)">1</button>
+        <button onclick="text(this)">2</button>
+        <button onclick="text(this)">3</button>
+        <button onclick="text(this)">+</button>
+        <br>
+        <button onclick="text(this)">00</button>
+        <button onclick="text(this)">0</button>
+        <button onclick="text(this)">.</button>
+        <button onclick="sum()">=</button>
+
+    </div>
+
+    <script>
+        values=""
+        function text(e){
+            x=e.innerHTML;
+            values+=x
+            document.getElementById("inp1").value=values;  
+
+        }
+        function sum(){
+            result=eval(values);
+            document.getElementById("inp1").value=result;
+            values=result;
+        }
+        function clean(){
+            document.getElementById("inp1").value="";
+            values=""
+        }
+        
+
+    </script>
+</body>
+</html>

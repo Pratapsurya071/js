@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #inp1{
+            width: 30px;
+        }
+        #inp2{
+            width: 30px;
+        }
+        #inp3{
+            width: 30px;
+        }
+        #inp4{
+            width: 30px;
+        }
+        #inp5{
+            width: 30px;
+        }
+        #inp6{
+            width: 30px;
+        }
+        #inp7{
+            width: 30px;
+        }
+        #inp8{
+            width: 30px;
+        }
+        #inp9{
+            width: 30px;
+        }
+        #inp10{
+            width: 30px;
+        }
+    </style>
+    
+</head>
+<body>
+    <input type="text" id="inp1">
+    <input type="text" id="inp2">
+    <button id="bt1">add</button>
+    <p id="p1"></p>
+
+    <input type="text" id="inp3">
+    <input type="text" id="inp4">
+    <button id="bt2">sub</button>
+    <p id="p2"></p>
+
+    <input type="text" id="inp5">
+    <input type="text" id="inp6">
+    <button id="bt3">multi</button>
+    <p id="p3"></p>
+
+    <input type="text" id="inp7">
+    <input type="text" id="inp8">
+    <button id="bt4">div</button>
+    <p id="p4"></p>
+
+    <input type="text" id="inp9">
+    <input type="text" id="inp10">
+    <button id="bt5">mod</button>
+    <p id="p5"></p>
+    
+    
+    <script>
+        document.getElementById("bt1").onclick=function(){
+          var  value1=parseInt(document.getElementById("inp1").value);
+          var  value2=parseInt(document.getElementById("inp2").value);
+           var value3=value1+value2;
+            document.getElementById("p1").innerHTML=value3;
+        }
+        document.getElementById("bt2").onclick=function(){
+          var  value1=parseInt(document.getElementById("inp3").value);
+          var  value2=parseInt(document.getElementById("inp4").value);
+           var value3=value1-value2;
+            document.getElementById("p2").innerHTML=value3;
+        }
+        document.getElementById("bt3").onclick=function(){
+          var  value1=parseInt(document.getElementById("inp5").value);
+          var  value2=parseInt(document.getElementById("inp6").value);
+           var value3=value1*value2;
+            document.getElementById("p3").innerHTML=value3;
+        }
+        document.getElementById("bt4").onclick=function(){
+          var  value1=parseInt(document.getElementById("inp7").value);
+          var  value2=parseInt(document.getElementById("inp8").value);
+           var value3=value1/value2;
+            document.getElementById("p4").innerHTML=value3;
+        }
+        document.getElementById("bt5").onclick=function(){
+          var  value1=parseInt(document.getElementById("inp9").value);
+          var  value2=parseInt(document.getElementById("inp10").value);
+           var value3=value1%value2;
+            document.getElementById("p5").innerHTML=value3;
+        }
+    </script>
+</body>
+</html>

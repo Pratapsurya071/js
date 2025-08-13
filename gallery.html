@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=di, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .maindiv{
+            height: 200px;
+            width: 250px;
+            border: 1px solid black;
+           
+            background-color: rgb(204, 226, 226);
+            margin-top: 50px;
+        }
+        .header{
+            width: 245px;
+            height:95px ;
+            display: flex;
+           justify-content: space-around;
+            border: none;
+        }
+        .div{
+            height: 90px;
+            width: 75px;
+            border: 1px solid black;
+            margin-left: 5px;
+            margin-top: 2px;
+            /* transform: scale(); */
+        }
+        #header2{
+            height: 200px;
+            width: 200px;
+           
+           margin-left: 300px;
+           margin-top: -200px;
+        }
+        
+
+    </style>
+</head>
+<body>
+    <div class="maindiv">
+        <div class="header">
+            <div class="div" onmouseover="zoom()"  onmouseleave="leave()" id="firstimg">
+                <img id="img1" src="https://media.gettyimages.com/id/90070875/photo/las-vegas-wrestler-john-cena-appears-in-the-ring-during-the-wwe-monday-night-raw-show-at-the.jpg?s=612x612&w=gi&k=20&c=m8Nn9dTJdues60o6C0nDdBUZiwj2XXVSw4IkI6rO1Tk=" alt=""width="100%" height="100%"/>
+            </div>
+        <div class="div" onmouseover="zoom1()" onmouseleave="leave1()" id="secondimg">
+            <img id="img2" src="https://people.com/thmb/j5ho56D-ErGY4uumLXPZJm_lCxA=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc():focal(677x461:679x463)/John-Cena-Contemplating-Ending-Wresting-Career-tout-2-011624-faefd3ab52f740859751a0168503b53c.jpg" alt=""width="100%" height="100%">
+        </div>
+        <div class="div" onmouseover="zoom2()" onmouseleave="leave2()" id="thirdimg">
+            <img id="img3" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTp3c0m9N0pjOefQl6P9RzSEB4TMh--t42fSA&s" alt="" width="100%" height="100%" >
+        </div>
+        </div>
+
+        <div class="header">
+            <div class="div" onmouseover="zoom3()" onmouseleave="leave3()" id="fourimg">
+                <img id="img4" src="https://media.gettyimages.com/id/1993695198/photo/las-vegas-nv-dwayne-the-rock-johnson-and-roman-reigns-during-the-wwe-wrestlemania-xl-kickoff.jpg?s=612x612&w=gi&k=20&c=tFFN7bUHSH9cVzs-AbyEw0uSJS_zrgKs8gejzhXVxVo=" alt=""width="100%" height="100%">
+            </div>
+        <div class="div" onmouseover="zoom4()" onmouseleave="leave4()" id="fiveimg">
+            <img id="img5" src="https://media.gettyimages.com/id/534234820/photo/dwayne-johnson-aka-the-rock-enters-the-ring-to-talk-smack-about-his-upcoming-opponent-john.jpg?s=612x612&w=gi&k=20&c=6gKcQwY_xnwSIxXnIKSZ8DWaHxnjJAukWstFIeZxUKI=" alt=""width="100%" height="100%">
+        </div>
+        <div class="div" onmouseover="zoom5()" onmouseleave="leave5()" id="siximg">
+            <img id="img6" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-Rag60SvmEbMQNEgGPMvRwJAXn055k-f0Qg&s" alt=""width="100%" height="100%">
+        </div>
+        
+        </div>
+
+    </div>
+    <div id="header2"></div>
+   <span id="crs"><a href="#" style="text-decoration: none; position: relative;
+    top: -203px;
+    left: 450px;">❌</a></span>
+   
+</body>
+
+<script>
+   document.getElementById("crs").style.display="none";
+    function zoom(){
+    let img = document.getElementById('firstimg');
+    img.style.transform= "scale(1.5)"
+    img.style.zIndex="1"
+     
+    }
+    function leave(){
+        let img = document.getElementById('firstimg');
+          img.style.transform= "scale(1)"
+          img.style.zIndex="0"
+    }
+
+    function zoom1(){
+        let img=document.getElementById("secondimg");
+        img.style.transform="scale(1.5)"
+          img.style.zIndex="1"
+    }
+    function leave1(){
+        let img=document.getElementById("secondimg");
+        img.style.transform="scale(1)"
+          img.style.zIndex="0"
+    }
+
+    function zoom2(){
+        let img=document.getElementById("thirdimg");
+        img.style.transform="scale(1.5)"
+          img.style.zIndex="1"
+    }
+    function leave2(){
+        let img=document.getElementById("thirdimg");
+        img.style.transform="scale(1)"
+        img.style.zIndex="0"
+    }
+
+    function zoom3(){
+        let img=document.getElementById("fourimg");
+        img.style.transform="scale(1.5)"
+          img.style.zIndex="1"
+    }
+    function leave3(){
+        let img=document.getElementById("fourimg");
+        img.style.transform="scale(1)"
+        img.style.zIndex="0"
+    }
+
+    function zoom4(){
+        let img=document.getElementById("fiveimg");
+        img.style.transform="scale(1.5)"
+          img.style.zIndex="1"
+    }
+    function leave4(){
+        let img =document.getElementById("fiveimg");
+        img.style.transform="scale(1)"
+        img.style.zIndex="0"
+    }
+
+    function zoom5(){
+        let img=document.getElementById("siximg");
+        img.style.transform="scale(1.5)"
+        img.style.zIndex="1"
+    }
+    function leave5(){
+        let img=document.getElementById("siximg");
+        img.style.transform="scale(1)"
+        img.style.zIndex="0"
+       
+    }
+
+    document.getElementById("img1").onclick = function(){
+    var img = document.getElementById("img1");
+    document.getElementById("header2").innerHTML = "<img src='https://media.gettyimages.com/id/90070875/photo/las-vegas-wrestler-john-cena-appears-in-the-ring-during-the-wwe-monday-night-raw-show-at-the.jpg?s=612x612&w=gi&k=20&c=m8Nn9dTJdues60o6C0nDdBUZiwj2XXVSw4IkI6rO1Tk='" + img.src + "' alt='" + img.alt + "' style='height:200px; width:170px'/>";
+document.getElementById("crs").style.display="block";
+    
+
+}
+
+    document.getElementById("crs").onclick = function(){
+    var img = document.getElementById("img1");
+    document.getElementById("header2").innerHTML = "<img src='https://media.gettyimages.com/id/90070875/photo/las-vegas-wrestler-john-cena-appears-in-the-ring-during-the-wwe-monday-night-raw-show-at-the.jpg?s=612x612&w=gi&k=20&c=m8Nn9dTJdues60o6C0nDdBUZiwj2XXVSw4IkI6rO1Tk='" + img.src + "' alt='" + img.alt + "' style='height:200px; width:170px; display:none;'/>";
+     document.getElementById("crs").style.display = "none"; 
+}
+document.getElementById("img2").onclick = function(){
+    var img = document.getElementById("img2");
+    document.getElementById("header2").innerHTML = "<img src='https://people.com/thmb/j5ho56D-ErGY4uumLXPZJm_lCxA=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc():focal(677x461:679x463)/John-Cena-Contemplating-Ending-Wresting-Career-tout-2-011624-faefd3ab52f740859751a0168503b53c.jpg'" + img.src + "' style='height:200px; width:170px'/>";
+    document.getElementById("crs").style.display = "block";
+}
+
+    document.getElementById("crs").onclick = function(){
+    var img = document.getElementById("img1");
+    document.getElementById("header2").innerHTML = "<img src='https://people.com/thmb/j5ho56D-ErGY4uumLXPZJm_lCxA=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc():focal(677x461:679x463)/John-Cena-Contemplating-Ending-Wresting-Career-tout-2-011624-faefd3ab52f740859751a0168503b53c.jpg'" + img.src + "' style='height:200px; width:170px; display:none;'/>";
+    document.getElementById("crs").style.display = "none"; 
+}
+
+document.getElementById("img3").onclick = function(){
+    var img = document.getElementById("img3");
+    document.getElementById("header2").innerHTML = "<img src='https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTp3c0m9N0pjOefQl6P9RzSEB4TMh--t42fSA&s'" + img.src + "' style='height:200px; width:170px'/>";
+    document.getElementById("crs").style.display = "block";
+}
+
+    document.getElementById("crs").onclick = function(){
+    var img = document.getElementById("img3");
+    document.getElementById("header2").innerHTML = "<img src='https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTp3c0m9N0pjOefQl6P9RzSEB4TMh--t42fSA&s'" + img.src + "' style='height:200px; width:170px; display:none;'/>";
+    document.getElementById("crs").style.display = "none"; 
+}
+
+document.getElementById("img4").onclick = function(){
+    var img = document.getElementById("img4");
+    document.getElementById("header2").innerHTML = "<img src='https://media.gettyimages.com/id/1993695198/photo/las-vegas-nv-dwayne-the-rock-johnson-and-roman-reigns-during-the-wwe-wrestlemania-xl-kickoff.jpg?s=612x612&w=gi&k=20&c=tFFN7bUHSH9cVzs-AbyEw0uSJS_zrgKs8gejzhXVxVo='" + img.src + "' style='height:200px; width:170px'/>";
+    document.getElementById("crs").style.display = "block";
+}
+
+    document.getElementById("crs").onclick = function(){
+    var img = document.getElementById("img4");
+    document.getElementById("header2").innerHTML = "<img src='https://media.gettyimages.com/id/1993695198/photo/las-vegas-nv-dwayne-the-rock-johnson-and-roman-reigns-during-the-wwe-wrestlemania-xl-kickoff.jpg?s=612x612&w=gi&k=20&c=tFFN7bUHSH9cVzs-AbyEw0uSJS_zrgKs8gejzhXVxVo='" + img.src + "' style='height:200px; width:170px; display:none;'/>";
+    document.getElementById("crs").style.display = "none"; 
+}
+document.getElementById("img5").onclick = function(){
+    var img = document.getElementById("img5");
+    document.getElementById("header2").innerHTML = "<img src='https://media.gettyimages.com/id/534234820/photo/dwayne-johnson-aka-the-rock-enters-the-ring-to-talk-smack-about-his-upcoming-opponent-john.jpg?s=612x612&w=gi&k=20&c=6gKcQwY_xnwSIxXnIKSZ8DWaHxnjJAukWstFIeZxUKI='" + img.src + "' style='height:200px; width:170px'/>";
+    document.getElementById("crs").style.display = "block";
+}
+
+    document.getElementById("crs").onclick = function(){
+    var img = document.getElementById("img5");
+    document.getElementById("header2").innerHTML = "<img src='https://media.gettyimages.com/id/534234820/photo/dwayne-johnson-aka-the-rock-enters-the-ring-to-talk-smack-about-his-upcoming-opponent-john.jpg?s=612x612&w=gi&k=20&c=6gKcQwY_xnwSIxXnIKSZ8DWaHxnjJAukWstFIeZxUKI='" + img.src + "' style='height:200px; width:170px; display:none;'/>";
+    document.getElementById("crs").style.display = "none"; 
+}
+
+document.getElementById("img6").onclick = function(){
+    var img = document.getElementById("img6");
+    document.getElementById("header2").innerHTML = "<img src='https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-Rag60SvmEbMQNEgGPMvRwJAXn055k-f0Qg&s'" + img.src + "' style='height:200px; width:170px'/>";
+    document.getElementById("crs").style.display = "block";
+}
+
+    document.getElementById("crs").onclick = function(){
+    var img = document.getElementById("img6");
+    document.getElementById("header2").innerHTML = "<img src='https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-Rag60SvmEbMQNEgGPMvRwJAXn055k-f0Qg&s'" + img.src + "' style='height:200px; width:170px; display:none;'/>";
+    document.getElementById("crs").style.display = "none"; 
+}
+
+
+
+</script>
+</html>

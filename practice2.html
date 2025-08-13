@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Access Input Example</title>
+</head>
+    <body>
+
+    <h3>Naam daaliye:</h3>
+    <input type="text" id="myInput" placeholder="Apna naam likhiye">
+    <button id="btn">Submit</button>
+
+    <h2 id="output"></h2>
+
+    <script>
+    var button=document.getElementById("btn");
+    button.addEventListener("click",function(){
+         let a=  document.getElementById("myInput").value
+         document.getElementById("output").innerHTML="apka input :"+"   " + a;
+    })
+          
+    </script>
+
+    </body>
+</html>

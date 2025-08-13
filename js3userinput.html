@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p id="p1">Ham apke liye dua karege baba!</p>
+    <input type="text" id="inp">
+    <button id="bt1">Submit kar de</button>
+
+<script>
+    // document.getElementById("bt1").onclick = function(){
+    //     document.getElementById("p1").innerHTML = document.getElementById("p1").innerHTML  + " <br> "+ " Baba ka jabab=> " + document.getElementById("inp").value;
+    // }
+
+    document.getElementById("bt1").onclick = function(){
+        var val = "";
+        val =  document.getElementById("inp").value;
+        document.getElementById("p1").innerHTML =  document.getElementById("p1").innerHTML + "<br>" + " baba ka jabab => " + val;
+    }
+</script>
+
+</body>
+</html>

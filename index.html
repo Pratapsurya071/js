@@ -1,0 +1,85 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+         .body{ 
+            text-align: center;
+           
+        }
+        h2{
+            color: rgb(157, 235, 14);
+        }
+        button:hover{
+            color: brown;
+            border-radius: 10px;
+          
+        }
+        #name{
+            border-radius: 10px;
+        }
+        #id{
+            border-radius: 10px;
+        }
+        #login{
+            border-radius: 10px;
+        }
+        #logout{
+            border-radius: 10px;
+        }
+        #date{
+            border-radius: 10px;
+        }
+        .maindiv{
+            border: 2px solid rgb(238, 18, 18);
+            height: 370px;
+            width: 300px;
+            margin: auto;
+            background-color: aquamarine;
+            border-radius: 10px;
+        }
+        
+       
+    </style>
+</head>
+<body>
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Work Log Form</title>
+</head>
+<body class="body">
+    <div class="maindiv">
+        <h2>Student Work Log Form</h2>
+  <form>
+    <label for="name">Student Name:</label><br>
+    <input type="text" id="name" name="student_name"  placeholder="Enter your name" ><br>
+
+    <label for="id">Student ID:</label><br>
+    <input type="text" id="id" name="student_id"  placeholder="Enter your student id"><br>
+
+    <label for="login">Login Time:</label><br>
+    <input type="time" id="login" name="login_time" ><br>
+
+    <label for="logout">Logout Time:</label><br>
+    <input type="time" id="logout" name="logout_time" ><br>
+
+    <label for="date">Date:</label><br>
+    <input type="date" id="date" name="date" ><br>
+
+
+    <label for="status">Work Status:</label>
+    <textarea id="status" name="work_status" rows="2" cols="30" placeholder="Enter work details..." ></textarea><br><br>
+
+    <button type="submit" onclick="submit()">Submit</button>
+  </form>
+
+    </div>
+  
+  
+</body>
+</html>

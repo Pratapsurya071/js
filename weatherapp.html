@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+   <style>
+    body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.weather-container {
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    width: 300px;
+}
+
+h1 {
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+input[type="text"] {
+    padding: 10px;
+    width: 80%;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+button {
+    padding: 10px 20px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+#weather-result {
+    margin-top: 20px;
+    font-size: 18px;
+}
+
+
+   </style>
+</head>
+<body>
+    <div class="weather-container">
+        <h1>Weather App</h1>
+        <input type="text" id="city" placeholder="Enter city name" />
+        <button onclick="getWeather()">Get Weather</button>
+        <div id="weather-result">
+            <!-- Weather data will be displayed here -->
+        </div>
+
+    <script>
+        // OpenWeatherMap API key (you need to replace this with your own API key)
+const apiKey = 'YOUR_API_KEY';
+
+function getWeather() {
+    const city = document.getElementById('city').value;
+    const weatherResult = document.getElementById('weather-result');
+
+    if (city === '') {
+        weatherResult.innerHTML = 'Please enter a city name.';
+        return;
+    }
+
+    const apiUrl = `https://api.openweathermap.org/data/2.5/weather?q=${city}&appid=${apiKey}&units=metric`;
+
+    fetch(apiUrl)
+        .then(response => response.json())
+        .then(data => {
+            if (data.cod === '404') {
+                weatherResult.innerHTML = 'City not found. Please try again.';
+            } else {
+                const weather = data.weather[0].description;
+                const temperature = data.main.temp;
+                const humidity = data.main.humidity;
+
+                weatherResult.innerHTML = `
+                    <p><strong>Weather:</strong> ${weather}</p>
+                    <p><strong>Temperature:</strong> ${temperature}°C</p>
+                    <p><strong>Humidity:</strong> ${humidity}%</p>
+                `;
+            }
+        })
+        .catch(error => {
+            weatherResult.innerHTML = 'Error fetching data. Please try again later.';
+            console.error(error);
+        });
+}
+
+      
+    </script>
+</body>
+</html>

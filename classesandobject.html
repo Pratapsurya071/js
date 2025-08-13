@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+
+    // const employee={
+    //     calctax(){
+    //         console.log("tax rate is 10%");
+    //     },
+    // };
+    // const karan={
+    //     salary:50000,
+    //     calctax(){
+    //         console.log("tax rate is 20%");
+    //     }
+    // };
+    // const arjun={
+    //     salary:30000,
+
+    // };
+    // const ajay={
+    //     salary:25000,
+    // }
+    // karan.__proto__= employee;
+    // arjun.__proto__=employee;
+    // ajay.__proto__=employee;
+
+    // class railwayform{
+    //     submit(){
+    //         alert(this.name + " "+"your form submitted with train no."+this.trinno)
+    //     }
+    //     cancle(){
+    //         alert(this.name + " "+"your form cancled with train no."+this.trinno)
+    //     }
+    //     fill(givename,trinno){
+    //         this.name=givename;
+    //         this.trinno=trinno;
+    //     }
+    // }
+   
+    // let harry1=new railwayform();
+    // harry1.fill("harry1",123456)
+
+    // let rohan1=new railwayform();
+    // rohan1.fill("rohan1",789456);
+
+    // harry1.submit();
+    // rohan1.cancle();
+
+    class railwayform{
+        constructor(givenname,trainno){
+            this.name=givenname;
+            this.trainno=trainno;
+        }
+        submit(){
+            alert(this.name+" "+"your form submmited"+this.trainno);
+        }
+        cancle(){
+            alert(this.name+" "+"your form canclled"+" "+this.trainno);
+        }
+    }
+    let harry=new railwayform("harry",123456)
+    let rohan=new railwayform("rohan",456789);
+
+    harry.submit();
+   
+
+</script>
+    
+</body>
+</html>

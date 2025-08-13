@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .maindiv{
+            height: 250px;
+            width: 300px;
+            border: 1px solid black;
+            margin-left: 40px;
+            margin-top: 15px;
+
+        }
+        .header1 ,.header2{
+            width: 280px;
+            height: 120px;
+        
+            margin: auto;
+            margin-top: 5px;
+            display: flex;
+        }
+        .div1, .div2{
+            width: 280px;
+            border: 1px solid black;
+            height: 100px;
+            margin:5px 10px
+        }
+
+        #nav{
+            display: flex;
+            gap: 500px;
+            background-color: pink;
+            margin-top: 0;
+            height: 30px;
+            border-radius: 10px;
+            width: 600px;
+            margin-left: 20px;
+        }
+        #cart{
+            height: 20px;
+            margin-top:5px ;
+            padding: 10px;
+
+        }
+        #right{
+            display: flex;
+            justify-content: space-between;
+            padding: 5px 0;
+        }
+
+    </style>
+</head>
+<body>
+    <div id="nav">
+
+        <h3 style="margin-top:3px ; margin-left: 15px;">Home</h3>
+        <img id="cart" src="shopping_cart_24dp_5F6368_FILL0_wght400_GRAD0_opsz24.svg" alt="">
+        
+    </div>
+
+
+
+
+   <div class="maindiv">
+    <div class="header1">
+        <div class="div1">
+            <img src="apple.jpg" alt="" style="height:50px;width: 50px;margin-left: 33px;margin-top: 5px;border-radius: 10px;">
+       <h6 style="text-align: center;margin-top: 2px;">Apple</h6>
+       <button onclick="addToCart(1,'apple',20)" style="height: 15px; width: 60px; font-size: 10px;position: relative; top: -23px;left: 28px;">Addtocart</button>
+        </div>
+        <div class="div2">
+            <img src="apple.jpg" alt="" style="height:50px;width: 50px;margin-left: 33px;margin-top: 5px;border-radius: 10px;">
+            <h6 style="text-align: center;margin-top: 2px;">Apple</h6>
+            <button onclick="addToCart(2,'apple',20)" style="height: 15px; width: 60px; font-size: 10px;position: relative; top: -23px;left: 28px;">Addtocart</button>
+        </div>
+
+    </div>
+    <div class="header2">
+ <div class="div1">
+    <img src="apple.jpg" alt="" style="height:50px;width: 50px;margin-left: 33px;margin-top: 5px;border-radius: 10px;">
+    <h6 style="text-align: center;margin-top: 2px;">Apple</h6>
+    <button onclick="addToCart(3,'apple',20)" style="height: 15px; width: 60px; font-size: 10px;position: relative; top: -23px;left: 28px;">Addtocart</button>
+    </div>
+        <div class="div2">
+            <img src="apple.jpg" alt="" style="height:50px;width: 50px;margin-left: 33px;margin-top: 5px;border-radius: 10px;">
+            <h6 style="text-align: center;margin-top: 2px;">Apple</h6>
+            <button onclick="addToCart(4,'apple',20)" style="height: 15px; width: 60px; font-size: 10px;position: relative; top: -23px;left: 28px;">Addtocart</button>
+        </div>
+    </div>
+
+
+   </div>
+
+
+   <div id="cart">
+   <div id="right"></div>
+<button onclick="clearCart()">claer cart</button>
+   </div>
+
+
+   <script>
+    function addToCart(id,name,price){
+        let cart=JSON.parse(localStorage.getItem("cart")) || [];
+        let existingItem = cart.find(item => item.id===id);
+        if(existingItem){
+            existingItem.quantity++;
+        } else{
+            cart.push({id,name,price,quantity:1})
+        }
+        localStorage.setItem("cart",JSON.stringify(cart));
+        displayCart();
+    }
+
+
+
+    function displayCart(){
+        let cart=JSON.parse(localStorage.getItem("cart")) || [];
+        let cartItems = document.getElementById("right");
+        cartItems.innerHTML="";
+        if(cart.length ===0){
+            cartItems.innerHTML="<p>cart is Empty</p>";
+            return;
+
+        }
+        cart.forEach(items => {
+            cartItems.innerHTML+=`
+            <div class = "right">
+                <span>${item.name} - $${item.price} (x${item.quantity})</span>
+                <button onclick ="removeFromcart(${item.id})">remove</button>
+                </div>
+                `;
+        });
+
+    }
+
+    window.onload = displaycart
+   </script>
+</body>
+</html>
